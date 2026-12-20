@@ -8,14 +8,14 @@ pkgver=3.3.5
 pkgrel=8
 pkgdesc='A lightweight secured socks5 proxy for embedded devices and low end boxes'
 arch=('x86_64')
-url='https://github.com/shadowsocks/shadowsocks-libev'
+url='https://github.com/shadowsocks/shadowsocks-c'
 license=('GPL3')
 depends=('libcap' 'mbedtls' 'libsodium' 'libev' 'c-ares' 'pcre' 'libcorkipset' 'libbloom')
 makedepends=('asciidoc' 'xmlto')
 options=('staticlibs' '!lto')
 options+=('!debug')
 install=${pkgname}.install
-source=("$pkgname-$pkgver.tar.gz::https://github.com/shadowsocks/$pkgname/archive/v$pkgver.tar.gz"
+source=("$pkgname-$pkgver.tar.gz::https://github.com/shadowsocks/shadowsocks-c/releases/download/v3.3.6/shadowsocks-libev-3.3.6.tar.gz"
 	'05-Fix-build-with-mbedtls3.6.patch'
         'shadowsocks-libev@.service'
         'shadowsocks-libev-server@.service'

@@ -1,6 +1,6 @@
 pkgbase = amneziawg-tools
 	pkgdesc = VPN amnezia WireGuard tools
-	pkgver = 1.5
+	pkgver = 3.1
 	pkgrel = 1
 	url = https://github.com/you-oops-dev/amneziawg-tools
 	arch = any

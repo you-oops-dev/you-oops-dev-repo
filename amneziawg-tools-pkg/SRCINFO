@@ -1,6 +1,6 @@
 pkgbase = amneziawg-tools
 	pkgdesc = VPN amnezia WireGuard tools
-	pkgver = 1.5
+	pkgver = 3.1
 	pkgrel = 1
 	url = https://github.com/you-oops-dev/amneziawg-tools
 	arch = any
@@ -11,7 +11,6 @@ pkgbase = amneziawg-tools
 	makedepends = patch
 	depends = bash
 	optdepends = openresolv: for DNS functionality
-	options = strip
 	source = amneziawg-tools::git+https://github.com/you-oops-dev/amneziawg-tools.git
 	source = config.exemple
 	source = wg-quick.target.patch

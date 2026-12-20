@@ -2,7 +2,7 @@
 
 _NAME_ACCOUNT_GITHUB=you-oops-dev
 pkgname=amneziawg-tools
-pkgver=1.5
+pkgver=3.1
 pkgrel=1
 pkgdesc="VPN amnezia WireGuard tools"
 arch=('any')

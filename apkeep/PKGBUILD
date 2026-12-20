@@ -7,7 +7,7 @@
 
 pkgname=apkeep
 pkgver=0.18.0
-pkgrel=1
+pkgrel=2
 pkgdesc='CLI tool from EFF for downloading APK files from various sources'
 url='https://github.com/EFForg/apkeep'
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz")
@@ -26,6 +26,9 @@ build() {
   export CARGO_TARGET_DIR=target
   #mkdir -pv .cargo
   #echo -e "[source.crates-io]\nreplace-with = \"vendored-sources\"\n[source.vendored-sources]\ndirectory = \"../vendor\"" > .cargo/config.toml
+  # OpenSSL 4.x is supported starting from openssl 0.10.78 / openssl-sys 0.9.114
+  cargo update -p openssl --precise 0.10.83
+  cargo update -p openssl-sys --precise 0.9.119
   cargo build --release
 }
 

@@ -124,9 +124,9 @@ jobs:
            export HOME_GITHUB=$(pwd)
            cp -fv ${HOME_GITHUB}/ready_packages/*.pkg.tar.* ${HOME_GITHUB}/artifact/
            rm -rf /home/build_pkg_container/ready_packages/ /home/build_pkg_container/build/ready_packages/
-           sudo -u build_pkg_container wget https://github.com/you-oops-dev/you-oops-dev-repo/releases/download/stable/vscodium-bin-${VSCODIUM_VERSION}-x86_64.pkg.tar.zst -P /tmp/
-           sudo -u build_pkg_container wget https://github.com/you-oops-dev/you-oops-dev-repo/releases/download/stable/vscodium-bin-marketplace-${VSCODIUM_MARKET_VERSION}-any.pkg.tar.zst -P /tmp/
-           sudo -u build_pkg_container pacman -U /tmp/vscodium-bin-marketplace-${VSCODIUM_MARKET_VERSION}-any.pkg.tar.zst /tmp/vscodium-bin-${VSCODIUM_VERSION}-x86_64.pkg.tar.zst --noconfirm && sudo -u build_pkg_container rm -fv /tmp/vscodium-bin-marketplace-${VSCODIUM_MARKET_VERSION}-any.pkg.tar.zst /tmp/vscodium-bin-${VSCODIUM_VERSION}-x86_64.pkg.tar.zst
+           sudo wget https://github.com/you-oops-dev/you-oops-dev-repo/releases/download/stable/vscodium-bin-${VSCODIUM_VERSION}-x86_64.pkg.tar.zst -P /tmp/
+           sudo wget https://github.com/you-oops-dev/you-oops-dev-repo/releases/download/stable/vscodium-bin-marketplace-${VSCODIUM_MARKET_VERSION}-any.pkg.tar.zst -P /tmp/
+           sudo pacman -U /tmp/vscodium-bin-marketplace-${VSCODIUM_MARKET_VERSION}-any.pkg.tar.zst /tmp/vscodium-bin-${VSCODIUM_VERSION}-x86_64.pkg.tar.zst --noconfirm && sudo rm -fv /tmp/vscodium-bin-marketplace-${VSCODIUM_MARKET_VERSION}-any.pkg.tar.zst /tmp/vscodium-bin-${VSCODIUM_VERSION}-x86_64.pkg.tar.zst
 
       - name: Show directory for view compile package
         run: |

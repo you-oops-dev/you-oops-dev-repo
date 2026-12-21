@@ -7,7 +7,7 @@
 # Contributor: Gabriel Moura <develop@srmoural.com.br>
 
 pkgname=lumina-desktop
-_pkgname=lumina
+_pkgname=lumina-x11
 pkgver=1.6.2
 pkgrel=3
 pkgdesc="A Lightweight QT5 Desktop for FreeBSD"

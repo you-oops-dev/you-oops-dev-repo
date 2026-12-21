@@ -118,15 +118,15 @@ jobs:
         env:
           PATH: /usr/lib/ccache/bin:/home/build_pkg_container/.local/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
           SHELL: /bin/bash
+          VSCODIUM_VERSION: 1.143.17232-1
+          VSCODIUM_MARKET_VERSION: 1.76.0-1
         run: |
            export HOME_GITHUB=$(pwd)
-           export vscodium_version=1.143.17232-1
-           export vscodium-bin-marketplace_version=1.76.0-1
            cp -fv ${HOME_GITHUB}/ready_packages/*.pkg.tar.* ${HOME_GITHUB}/artifact/
            rm -rf /home/build_pkg_container/ready_packages/ /home/build_pkg_container/build/ready_packages/
-           wget https://github.com/you-oops-dev/you-oops-dev-repo/releases/download/stable/vscodium-bin-${vscodium_version}-x86_64.pkg.tar.zst -P ${HOME_GITHUB}
-           wget https://github.com/you-oops-dev/you-oops-dev-repo/releases/download/stable/vscodium-bin-marketplace-${vscodium-bin-marketplace_version}-any.pkg.tar.zst -P ${HOME_GITHUB}
-           sudo -u build_pkg_container pacman -U ${HOME_GITHUB}/vscodium-bin-marketplace-${vscodium-bin-marketplace_version}-any.pkg.tar.zst ${HOME_GITHUB}/vscodium-bin-${vscodium_version}-x86_64.pkg.tar.zst --noconfirm && rm -fv ${HOME_GITHUB}/vscodium-bin-marketplace-${vscodium-bin-marketplace_version}-any.pkg.tar.zst ${HOME_GITHUB}/vscodium-bin-${vscodium_version}-x86_64.pkg.tar.zst
+           wget https://github.com/you-oops-dev/you-oops-dev-repo/releases/download/stable/vscodium-bin-${VSCODIUM_VERSION}-x86_64.pkg.tar.zst -P ${HOME_GITHUB}
+           wget https://github.com/you-oops-dev/you-oops-dev-repo/releases/download/stable/vscodium-bin-marketplace-${VSCODIUM_MARKET_VERSION}-any.pkg.tar.zst -P ${HOME_GITHUB}
+           sudo -u build_pkg_container pacman -U ${HOME_GITHUB}/vscodium-bin-marketplace-${VSCODIUM_MARKET_VERSION}-any.pkg.tar.zst ${HOME_GITHUB}/vscodium-bin-${VSCODIUM_VERSION}-x86_64.pkg.tar.zst --noconfirm && rm -fv ${HOME_GITHUB}/vscodium-bin-marketplace-${VSCODIUM_MARKET_VERSION}-any.pkg.tar.zst vscodium-bin-${VSCODIUM_VERSION}-x86_64.pkg.tar.zst
 
       - name: Show directory for view compile package
         run: |

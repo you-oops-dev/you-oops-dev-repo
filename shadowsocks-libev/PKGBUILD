@@ -15,14 +15,14 @@ makedepends=('asciidoc' 'xmlto')
 options=('staticlibs' '!lto')
 options+=('!debug')
 install=${pkgname}.install
-source=("$pkgname-$pkgver.tar.gz::https://github.com/shadowsocks/shadowsocks-c/releases/download/v3.3.6/shadowsocks-libev-3.3.6.tar.gz"
+source=("$pkgname-$pkgver.tar.gz::https://github.com/shadowsocks/shadowsocks-c/releases/download/v3.3.5/shadowsocks-libev-3.3.5.tar.gz"
 	'05-Fix-build-with-mbedtls3.6.patch'
         'shadowsocks-libev@.service'
         'shadowsocks-libev-server@.service'
         'shadowsocks-libev-redir@.service'
         'shadowsocks-libev-tunnel@.service')
 
-sha512sums=('b09995e25710b73a4676a2be8009be6b4dda857b037c71ff5cc8980a10504696161eec3bc64fde385450d8f63ee18cb7a18610d3efd14da07df386ff188920df'
+sha512sums=('5db5cf847d36818c985df066d97c94d7aadd729dda5fb07db388afa8faea6017e3ff1713f272175768c9b07d7c9eec97d8d0fa4325ff41f5e41e607d4a15bc44'
 	    'SKIP'
             'eac17ca83d9f754a82a8fbb1c98bfaf0aa0ea3017cb834bca354b77948decd23c58211aef9824498a28d2dd9d227fb75ae14fe63e59090e83a37fd0ca4d1dc73'
             '462c79ef946bd1e7d575e816d7aff02449c38f776e9c407f22ed6e68bc42087cff7c53cc963ad120601ef8901f10c6981808dad30c8026ab06829a35a2b854c0'

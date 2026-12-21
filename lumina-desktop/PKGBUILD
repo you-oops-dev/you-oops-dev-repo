@@ -29,7 +29,7 @@ conflicts=(insight-fm)
 options=('!lto')
 options+=('!debug')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/lumina-desktop/lumina/archive/refs/tags/v${pkgver}.tar.gz")
-sha512sums=('0bebdc89644af49232ad9a0b753dee501f3e99d6615ce926c71790932d228e3c6676ca4835aeaf6badf5455102278261e48bed0d3004fe9209aca68d620cae02')
+sha512sums=('88f1a1feb5986eaa77e9309f17c700d73e6726ee651887787c3d44700dc37bafc4cd5d1263b71bb12a26cf30b6cdff5dd935e615378bd26ca705ce6be723b764')
 
 build(){
   cd $_pkgname-$pkgver || return 1

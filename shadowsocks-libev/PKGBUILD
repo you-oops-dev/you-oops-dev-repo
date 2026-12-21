@@ -47,7 +47,7 @@ sed -i 's|AC_CONFIG_FILES(\[libbloom/Makefile libcork/Makefile libipset/Makefile
 
 build() {
   cd "$srcdir"/$pkgname-$pkgver
-  ./autogen.sh
+#  ./autogen.sh
   export CFLAGS="$CFLAGS -I/usr/include" LDFLAGS="$LDFLAGS -L/usr/lib"
   ./configure --prefix=/usr --enable-system-shared-lib --disable-documentation
   make -s

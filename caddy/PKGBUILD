@@ -19,14 +19,13 @@ depends=(
   mailcap
 )
 makedepends=(
-  git
   go
 )
 backup=(etc/caddy/Caddyfile)
 options=(!lto)
 source=(
-  "git+https://github.com/caddyserver/caddy.git#tag=v${pkgver}"
-  "caddy-dist::git+https://github.com/caddyserver/dist.git#tag=v${pkgver}"
+  "${pkgname}-${pkgver}.tar.gz::https://github.com/caddyserver/caddy/archive/refs/tags/v${pkgver}.tar.gz"
+  "caddy-dist.tar.gz::https://github.com/caddyserver/dist/archive/refs/tags/v${pkgver}.tar.gz"
   caddy.service
   caddy-api.service
   caddy.tmpfiles
@@ -35,8 +34,8 @@ source=(
   use-data-dir-for-autosave.patch
   "$pkgname-disable-executable-altering-commands.patch::https://src.fedoraproject.org/rpms/caddy/raw/rawhide/f/0001-Disable-commands-that-can-alter-the-binary.patch"
 )
-sha512sums=('fd32ba875767972f2c0a81ee8784ffe50be0dfd53db87e17473099d2b72c02c4fb2c1937f6c1eaf685118aaf3ab16ce95f20527de8ad39b243756caae796a477'
-            '3ba21ee94d60e50a293c7f0a65c5583ffecd216b76e32013d842088a64fb7a44bd07408f591776942a18aa6c8667a95b5b25467309bba696bc3d6ece67ff9b1b'
+sha512sums=('44e7832221a6050bee5faf06902c02c64dc5fff252990abb134984185ca578043532eeefe1d4fc197d2dff39b3afa55c3f38745e6db3b663efa7f024b5956633'
+            'c6bd2490710332d70fc4582d96c7ba80732aaca5b9cc24fb8499a694742b3e3d97d2a091d2e5f21daab1442b56ab23ad25297d88cbc2892e9d56f0c68add14e9'
             'e6cdf5f81af01d0a6290ef9503d0bd90244684a6305e5638f079c234b2bc6454688daea3ea9d1b6a6f00eeba0375e9c4372e64c5cb49b5d1206384d2a7201273'
             '6c9d5dce22f1f0f4e222d4adeccd93c486b3be2ac221a7f8a58933b22ce91fe3da8ad38e6db7212846e4ab6336ebc058df16215a43636b965dfed469b3aaa2f6'
             '55ee8d3f8b14f9adddc7a1026addcea4f85b4bae4cd512fd4da2a5e8adaae4b6fd0f486d2e3847f75518f4710a897b4fca84e48ee15700b968bad762125c4742'
@@ -44,15 +43,16 @@ sha512sums=('fd32ba875767972f2c0a81ee8784ffe50be0dfd53db87e17473099d2b72c02c4fb2
             '4be1ed23e6600d8072c7f4fabd2bd926708502a55d84ae4f62aff9885c7b8e45ad0554503d0fc796338577adfca9e467c468a82ba56ffd69e4ec2778d69bc198'
             '563d6b45e91fc584fb5a27caaa382f59c140cb0a1b28b8d8faced4f7c7cad86d8671eb6ac10056f41518a842c8f606130d7e0c71df2b731d5eb0b4c868ea5d41'
             '42384fa3314e367c4d7ac3e07af66cf7000f68b6d6354183c5ee1579bd46ea6a29edfa84f9cdf5084d99d74af50ea5b14e3979d38ff806232756991bcac2e8db')
+
 validpgpkeys=(
   29D0817A67156E4F25DC24782A349DD577D586A5 # Matthew Holt <mholt@users.noreply.github.com>
 )
 
 prepare() {
   # welcome page
-  sed 's|/var/www/html|/srv/http|g' -i caddy-dist/welcome/index.html
+  sed 's|/var/www/html|/srv/http|g' -i ${srcdir}/dist-2.11.9/welcome/index.html
 
-  cd ${pkgname}
+  cd ${srcdir}/${pkgname}-${pkgver}
   # do not write in /etc
   patch -Np1 < ../use-data-dir-for-autosave.patch
   # disable commands that bypass the package manager
@@ -62,7 +62,7 @@ prepare() {
 }
 
 build() {
-  cd ${pkgname}
+  cd ${srcdir}/${pkgname}-${pkgver}
   export CGO_LDFLAGS=${LDFLAGS}
   export CGO_CPPFLAGS=${CPPFLAGS}
   export CGO_CFLAGS=${CFLAGS}
@@ -99,7 +99,7 @@ check() {
 }
 
 package() {
-  install -vDm 644 -t "${pkgdir}/usr/share/caddy" caddy-dist/welcome/index.html
+  install -vDm 644 -t "${pkgdir}/usr/share/caddy" ${srcdir}/dist-2.11.9/welcome/index.html
 
   install -vDm 644 -t "${pkgdir}/usr/lib/systemd/system" caddy.service caddy-api.service
   install -vDm 644 caddy.tmpfiles "${pkgdir}/usr/lib/tmpfiles.d/caddy.conf"
@@ -108,9 +108,9 @@ package() {
   install -vDm 644 -t "${pkgdir}/etc/caddy" Caddyfile
   install -vd "${pkgdir}/etc/caddy/conf.d"
 
-  install -vDm 644 caddy/caddy.zsh "${pkgdir}/usr/share/zsh/site-functions/_caddy"
-  install -vDm 644 caddy/caddy.bash "${pkgdir}/usr/share/bash-completion/completions/caddy"
-  install -vDm 644 caddy/caddy.fish "${pkgdir}/usr/share/fish/vendor_completions.d/caddy.fish"
+  install -vDm 644 ${pkgname}-${pkgver}/caddy.zsh "${pkgdir}/usr/share/zsh/site-functions/_caddy"
+  install -vDm 644 ${pkgname}-${pkgver}/caddy.bash "${pkgdir}/usr/share/bash-completion/completions/caddy"
+  install -vDm 644 ${pkgname}-${pkgver}/caddy.fish "${pkgdir}/usr/share/fish/vendor_completions.d/caddy.fish"
 
 # Build custom caddy with xcaddy
   xcaddy build v${pkgver} --with github.com/caddyserver/transform-encoder@v0.0.0-20260423033309-ba4124974830 --with github.com/mholt/caddy-ratelimit@v0.1.0 --with github.com/mholt/caddy-dynamicdns@v0.0.0-20260805195708-67d107a42c02 --with github.com/porech/caddy-maxmind-geolocation@v1.0.3 --with github.com/caddyserver/forwardproxy@v0.0.0-20260321230143-0aab84dad4fc --with github.com/mholt/caddy-webdav@v0.0.0-20260127042217-fa2f366b0d75 --with github.com/ueffel/caddy-brotli@v1.7.0 --with github.com/mholt/caddy-l4@v0.1.3 --with github.com/greenpau/caddy-security@v1.8.1 --with github.com/corazawaf/coraza-caddy/v2@v2.7.0 --with github.com/caddyserver/cache-handler@v0.17.0 --with github.com/caddyserver/replace-response@80962887e4c680abfd1b11ce1403fa8cc0fdd3d6

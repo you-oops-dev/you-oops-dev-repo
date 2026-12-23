@@ -1,0 +1,121 @@
+d20cc1c2ee56e5434142d6fbbfb9b45751841030	not-for-merge	branch 'master' of https://github.com/caddyserver/dist
+458a1906d54d5a308346cba824684aff3845556d	not-for-merge	branch 'new-ci' of https://github.com/caddyserver/dist
+3adafa4a0ce8adaa9c0743fdd4231e2b854e9218	not-for-merge	'refs/pull/1/head' of https://github.com/caddyserver/dist
+7c5cdb84dbb8ad8b595e5071f7cbb23ae0bf71ea	not-for-merge	'refs/pull/10/head' of https://github.com/caddyserver/dist
+cc21dffb9a31ee81efc14744cc60fcacb967ddd8	not-for-merge	'refs/pull/104/head' of https://github.com/caddyserver/dist
+2277ee20a849fbf274077c88330414117de3b934	not-for-merge	'refs/pull/105/head' of https://github.com/caddyserver/dist
+eb9d8e69d938a06c8b517355d40b39a83c3882ea	not-for-merge	'refs/pull/105/merge' of https://github.com/caddyserver/dist
+dfcecbc32bb0abc155364cb28ee9ae542e2b42e4	not-for-merge	'refs/pull/108/head' of https://github.com/caddyserver/dist
+b2466a6f90eaff6abe114be68684351a0426144f	not-for-merge	'refs/pull/108/merge' of https://github.com/caddyserver/dist
+b414b45abb933ea7e14f2e9c97ecb4b4cd5e1707	not-for-merge	'refs/pull/109/head' of https://github.com/caddyserver/dist
+41de4719ff50545a5f66a221cf7c6fdde7eefe00	not-for-merge	'refs/pull/11/head' of https://github.com/caddyserver/dist
+ddcb8c0c539b5f25be7464efd57a56778c780a19	not-for-merge	'refs/pull/111/head' of https://github.com/caddyserver/dist
+2712be46fbccddc45ffbc6f4e02d6c8cf647a2c7	not-for-merge	'refs/pull/12/head' of https://github.com/caddyserver/dist
+3af70ed88f2b1178ab281c308fb7d1643b4f70b7	not-for-merge	'refs/pull/121/head' of https://github.com/caddyserver/dist
+5af0024a0a6638df31dd68d516b98c25e827dda3	not-for-merge	'refs/pull/125/head' of https://github.com/caddyserver/dist
+d361271a5ee673879b1f9cbf3aa7167eddff784e	not-for-merge	'refs/pull/126/head' of https://github.com/caddyserver/dist
+d9d527325d20fdd9b51bbf679cf681e137921fbe	not-for-merge	'refs/pull/13/head' of https://github.com/caddyserver/dist
+1abd7c7ae592b2cb4f7d273ba2888905db22bc80	not-for-merge	'refs/pull/135/head' of https://github.com/caddyserver/dist
+6640433bb4dc310361293bb588d18f74207ed60b	not-for-merge	'refs/pull/136/head' of https://github.com/caddyserver/dist
+20517833265864397c6f825bf6002b10a8e488cd	not-for-merge	'refs/pull/14/head' of https://github.com/caddyserver/dist
+dbc318fc5458a772dcb4b6275bf5cedf075d7513	not-for-merge	'refs/pull/141/head' of https://github.com/caddyserver/dist
+990423773d2467c3558d1b00617def0aad7a8b0e	not-for-merge	'refs/pull/145/head' of https://github.com/caddyserver/dist
+38b11f83c605f5c3cedf50c6ba77a41daf4b618c	not-for-merge	'refs/pull/15/head' of https://github.com/caddyserver/dist
+f1739ed790e51a6760c40e732ec3ffd56893d8ee	not-for-merge	'refs/pull/16/head' of https://github.com/caddyserver/dist
+6402b59b8bac1700505ae8717f590c2f37b3dc9d	not-for-merge	'refs/pull/17/head' of https://github.com/caddyserver/dist
+d3871ffe2a6c18111ab55d322ed68b70210b11fb	not-for-merge	'refs/pull/18/head' of https://github.com/caddyserver/dist
+77eacf514f713cd27ea44edec79942c28f4e2838	not-for-merge	'refs/pull/19/head' of https://github.com/caddyserver/dist
+95dd3fa74dbea7379d005deba1f5f3ca45f1c1ae	not-for-merge	'refs/pull/2/head' of https://github.com/caddyserver/dist
+cd68ca774fa7741c74033bd7ab55a9c80c8358fd	not-for-merge	'refs/pull/20/head' of https://github.com/caddyserver/dist
+ba0a308ba6a4bff6a31319afbd195652c78b4b95	not-for-merge	'refs/pull/23/head' of https://github.com/caddyserver/dist
+4b006409337473beaed01ebc675873362597415d	not-for-merge	'refs/pull/24/head' of https://github.com/caddyserver/dist
+8dcd4b51645f0e67f2cf43fb4361d1904aafdd8f	not-for-merge	'refs/pull/25/head' of https://github.com/caddyserver/dist
+10391eb4e37a81346173fe7642c927db2a512069	not-for-merge	'refs/pull/26/head' of https://github.com/caddyserver/dist
+623ef0ee626164db51ccf9b4d3eea4dd03e8de43	not-for-merge	'refs/pull/27/head' of https://github.com/caddyserver/dist
+7088af11d1facb812c0f473e7baf49c1401c716b	not-for-merge	'refs/pull/3/head' of https://github.com/caddyserver/dist
+af037f92d77a340d03f1ee8e13143d7ebe7f6336	not-for-merge	'refs/pull/30/head' of https://github.com/caddyserver/dist
+eac493096b4f9c092c3502cd1c2bd7dff38278f7	not-for-merge	'refs/pull/33/head' of https://github.com/caddyserver/dist
+3f7c88be24817ad97a5786aa3d34aad779dcdb50	not-for-merge	'refs/pull/34/head' of https://github.com/caddyserver/dist
+54154396313f188a9f04df6d293c120ab275c750	not-for-merge	'refs/pull/35/head' of https://github.com/caddyserver/dist
+f4b6ee56cd3fa5c54666eab730de9dd1cba92b04	not-for-merge	'refs/pull/36/head' of https://github.com/caddyserver/dist
+58df1df8ea6700e7f73aec9c35aa83980eeda60b	not-for-merge	'refs/pull/4/head' of https://github.com/caddyserver/dist
+9e66a4931674a0b5441e0fb0608b51ada0f5d33c	not-for-merge	'refs/pull/41/head' of https://github.com/caddyserver/dist
+612ea2404c7d3c7b1e8fda8c43ce6f20a08dc630	not-for-merge	'refs/pull/46/head' of https://github.com/caddyserver/dist
+5bf41955741d7bee6c24f9bc451feb1a6ac9481b	not-for-merge	'refs/pull/5/head' of https://github.com/caddyserver/dist
+767247ee8d2b6d5c149f8daab8d518069ac2a82a	not-for-merge	'refs/pull/52/head' of https://github.com/caddyserver/dist
+45e85e7f59590dedd58caaad228cdcc497c1ac56	not-for-merge	'refs/pull/55/head' of https://github.com/caddyserver/dist
+b9cd9a415661430ac5d3f462e054ebdb7371173a	not-for-merge	'refs/pull/57/head' of https://github.com/caddyserver/dist
+f4604754734104e7ed3584051767b94fe416a6b5	not-for-merge	'refs/pull/58/head' of https://github.com/caddyserver/dist
+c4c9a6acceeedb2be7f969cec7bec224c940fdd2	not-for-merge	'refs/pull/59/head' of https://github.com/caddyserver/dist
+3a1d47e62096111aabf36ee7d084371efc33a4da	not-for-merge	'refs/pull/6/head' of https://github.com/caddyserver/dist
+ad5250c362188d04919c12c6c298f95e45c3ae3f	not-for-merge	'refs/pull/60/head' of https://github.com/caddyserver/dist
+b67abdcf430f769dad0cd34145eb074b1b391806	not-for-merge	'refs/pull/61/head' of https://github.com/caddyserver/dist
+44772297a992c0416a17befe088be83d6b66435a	not-for-merge	'refs/pull/64/head' of https://github.com/caddyserver/dist
+8a6f0eb567d786b80c1ed6c53275d8a9470689b1	not-for-merge	'refs/pull/68/head' of https://github.com/caddyserver/dist
+0979c0be011aa9108b2f226fa4f9a1163cd5fba8	not-for-merge	'refs/pull/7/head' of https://github.com/caddyserver/dist
+4123f4446d563ce791ed153a8d58067bb4c05767	not-for-merge	'refs/pull/70/head' of https://github.com/caddyserver/dist
+0b603d1657e04ee76f573155d5b2930406a26c71	not-for-merge	'refs/pull/73/head' of https://github.com/caddyserver/dist
+96354eca0f7e021c1e5606c90cfed2a42809577f	not-for-merge	'refs/pull/75/head' of https://github.com/caddyserver/dist
+b3b5669e526b925051635644a7f7aeaa248fe1cf	not-for-merge	'refs/pull/77/head' of https://github.com/caddyserver/dist
+2c02f19344f2dc554aedfece841cd6e073f3a89c	not-for-merge	'refs/pull/79/head' of https://github.com/caddyserver/dist
+445228be4374b86f1a3505c446f8338f7b18232e	not-for-merge	'refs/pull/8/head' of https://github.com/caddyserver/dist
+0ef0d3866e69639bc746d39a1c184892c5d9d1df	not-for-merge	'refs/pull/84/head' of https://github.com/caddyserver/dist
+caa4d8d8a5df21a9921e60987f21b5850c06ec29	not-for-merge	'refs/pull/85/head' of https://github.com/caddyserver/dist
+806b643003c7e7505bb761dc13e96ba69514aa0a	not-for-merge	'refs/pull/86/head' of https://github.com/caddyserver/dist
+4ea58a7427111e125f37fc7bbf4f721888e21e5b	not-for-merge	'refs/pull/87/head' of https://github.com/caddyserver/dist
+29b3c77b009b9055e02c4ad5b9409102cbbb009d	not-for-merge	'refs/pull/88/head' of https://github.com/caddyserver/dist
+1ba6b9ba2334d4578fad624248b1735367d5ab92	not-for-merge	'refs/pull/88/merge' of https://github.com/caddyserver/dist
+7bcc0981c54b2d3abb8f0740091d39f37300e0c9	not-for-merge	'refs/pull/89/head' of https://github.com/caddyserver/dist
+928e2815ef638e6374a58b2a5ced18527c9ba6e2	not-for-merge	'refs/pull/92/head' of https://github.com/caddyserver/dist
+99e75fe1384ad5258f4503260170fcb6f4299555	not-for-merge	'refs/pull/93/head' of https://github.com/caddyserver/dist
+6358d637095260589a9d0641e5bf806aac82e3cd	not-for-merge	'refs/pull/98/head' of https://github.com/caddyserver/dist
+ad32e72fbd24bdeff806d7e3b3f771a2a9c1b72f	not-for-merge	tag 'v2.10.0' of https://github.com/caddyserver/dist
+7b72dcfd401a5d48b1e2b5d3ec1991abeaaae99d	not-for-merge	tag 'v2.10.0-beta.1' of https://github.com/caddyserver/dist
+487826415e639ad170fb7013cbca3246daacc469	not-for-merge	tag 'v2.10.0-beta.2' of https://github.com/caddyserver/dist
+45a76aaee205cf26507cd2116c6eb980ab5683cf	not-for-merge	tag 'v2.10.0-beta.3' of https://github.com/caddyserver/dist
+aaabbb671b081437bb23de90afa00e0bcee585dc	not-for-merge	tag 'v2.10.0-beta.4' of https://github.com/caddyserver/dist
+545478ff36e0b286e20ad40a81272b3da4926e95	not-for-merge	tag 'v2.10.1' of https://github.com/caddyserver/dist
+56c7c16261f1926fcf444082f2fb0a5419e51eee	not-for-merge	tag 'v2.10.2' of https://github.com/caddyserver/dist
+9825b9b3018c160bc66645f100d5239a1def32ec	not-for-merge	tag 'v2.11.0-beta.1' of https://github.com/caddyserver/dist
+9e7c707604848f3a727f24fc3d99e6932da14493	not-for-merge	tag 'v2.11.0-beta.2' of https://github.com/caddyserver/dist
+9737759095f3d802dfba7b59ad9c60391c93efd0	not-for-merge	tag 'v2.11.1' of https://github.com/caddyserver/dist
+78e64bb312a7421b79f6d51c080c1967725dc40d	not-for-merge	tag 'v2.11.2' of https://github.com/caddyserver/dist
+0a192644838a62cc1fd6281969dbaa8b1f6e96da	not-for-merge	tag 'v2.11.3' of https://github.com/caddyserver/dist
+1671d6b3a2dfae6a9ca7b90c528a0a24ab8d4926	not-for-merge	tag 'v2.11.4' of https://github.com/caddyserver/dist
+9e4eb614393be79e055a5208141f85928ffc2c46	not-for-merge	tag 'v2.11.6' of https://github.com/caddyserver/dist
+7b3ab241c9558ad07e9910f2ae1fec3d18792cb5	not-for-merge	tag 'v2.11.7' of https://github.com/caddyserver/dist
+908a345f1894c8361155a781a6c3936dc02e0025	not-for-merge	tag 'v2.11.8' of https://github.com/caddyserver/dist
+b4a96cb66fccce2413c1727cd06c3c3981568805	not-for-merge	tag 'v2.11.9' of https://github.com/caddyserver/dist
+8bab50f31bb352a9d2b286633f99917192f5fc3f	not-for-merge	tag 'v2.4.4' of https://github.com/caddyserver/dist
+c4d5389b5248bd20da95488e72c6b1197677da1e	not-for-merge	tag 'v2.4.5' of https://github.com/caddyserver/dist
+0f9eaec0213a054fe2cf8f4c25e3adf6dcc54d3c	not-for-merge	tag 'v2.4.6' of https://github.com/caddyserver/dist
+a941b92b6b3f16498fc3835ae8fe2d0ad34705ef	not-for-merge	tag 'v2.5.0' of https://github.com/caddyserver/dist
+6d797f8a3061b80977bec1dc715dec4d74138cdb	not-for-merge	tag 'v2.5.0-beta.1' of https://github.com/caddyserver/dist
+f010b0adeaf5ae1c7ff272c483eaed22b86aee0f	not-for-merge	tag 'v2.5.0-rc.1' of https://github.com/caddyserver/dist
+81a86ff9630aa9d788a060159a2294c94c44366a	not-for-merge	tag 'v2.5.1' of https://github.com/caddyserver/dist
+667eea69c57d0cee9476aac0b3e4e63a9d7f0dc7	not-for-merge	tag 'v2.5.2' of https://github.com/caddyserver/dist
+43a1e38b457c7255f1f8e72a4f96b3bc493a2474	not-for-merge	tag 'v2.6.0' of https://github.com/caddyserver/dist
+ac4b54bf84ca2aaf6bac3d46ddd05554d38f70ea	not-for-merge	tag 'v2.6.0-beta.3' of https://github.com/caddyserver/dist
+1aa7990c0945c36ee9f9b518c9e5a2a830b2d511	not-for-merge	tag 'v2.6.0-beta.5' of https://github.com/caddyserver/dist
+d9818e7a607fb50922c5f07801bc5195ea951fdb	not-for-merge	tag 'v2.6.1' of https://github.com/caddyserver/dist
+024373f1d683de0a6997eeb0f9b5b051b09f4a44	not-for-merge	tag 'v2.6.2' of https://github.com/caddyserver/dist
+0e53aedc178647b14ef0e403b0a335c75a66f5eb	not-for-merge	tag 'v2.6.3' of https://github.com/caddyserver/dist
+b0756f15b2035d3e59a9f6f64986c5c9b964e8cb	not-for-merge	tag 'v2.6.4' of https://github.com/caddyserver/dist
+8d1136daecf0cfe7f4eacbe3dba0b1b3af4acbe6	not-for-merge	tag 'v2.7.0' of https://github.com/caddyserver/dist
+22c418ed18e1ef6e8df6439a22f2ddcd8d62714e	not-for-merge	tag 'v2.7.0-beta.1' of https://github.com/caddyserver/dist
+78de421c604fd6abee4e312ca86ff3e7eb45c537	not-for-merge	tag 'v2.7.0-beta.2' of https://github.com/caddyserver/dist
+a3401257939bb6c5d7deda719423a80592b432af	not-for-merge	tag 'v2.7.1' of https://github.com/caddyserver/dist
+3769ba2a1325e1583dc022e115552831e1edf436	not-for-merge	tag 'v2.7.2' of https://github.com/caddyserver/dist
+50ceddcce5a4268e2ada64dff342a94642c043dc	not-for-merge	tag 'v2.7.3' of https://github.com/caddyserver/dist
+dfd137a475ae1276ba16bade0f95258d9daf0e50	not-for-merge	tag 'v2.7.4' of https://github.com/caddyserver/dist
+0f469ebd06c988bc0b899fb76a3d8e1e81c9db8e	not-for-merge	tag 'v2.7.5' of https://github.com/caddyserver/dist
+dc15ceddcf8b40775dc00260447c080c1bc113a6	not-for-merge	tag 'v2.7.6' of https://github.com/caddyserver/dist
+ca09f4db81e8db0af9d9b1396ac6925cb30f6e3e	not-for-merge	tag 'v2.8.0' of https://github.com/caddyserver/dist
+af9e356d7ec6a298a3a2df8777306d93ec3ccf2d	not-for-merge	tag 'v2.8.0-beta.1' of https://github.com/caddyserver/dist
+b7bec26d13de54d87bbbc3a0ef23d9ad0870b632	not-for-merge	tag 'v2.8.0-beta.2' of https://github.com/caddyserver/dist
+520bd34b277b0c8f059271080d31657d617fbcf4	not-for-merge	tag 'v2.8.0-rc.1' of https://github.com/caddyserver/dist
+fe420ef6fcee0458386e78b939de59171188be69	not-for-merge	tag 'v2.8.1' of https://github.com/caddyserver/dist
+265df6e5d23d198e7b20c904ba1778da3d19e81d	not-for-merge	tag 'v2.8.2' of https://github.com/caddyserver/dist
+73071a3ce412ae80c8c78444c49c09738dd7d9fa	not-for-merge	tag 'v2.8.4' of https://github.com/caddyserver/dist
+169bd7047bac6cefaf4f1d95fa3b41b98ce22970	not-for-merge	tag 'v2.9.0' of https://github.com/caddyserver/dist
+1bb85c7f839809b2eb0eb75fcc2a12188d7ce02a	not-for-merge	tag 'v2.9.1' of https://github.com/caddyserver/dist

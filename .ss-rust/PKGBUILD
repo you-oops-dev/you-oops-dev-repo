@@ -37,6 +37,7 @@ build() {
   export LIBCLANG_PATH=/usr/lib
   export RUSTUP_TOOLCHAIN=stable
   export CARGO_TARGET_DIR=target
+  export RUSTC_WRAPPER=sccache
   cd "${pkgname}-${pkgver}" || return 1
   mkdir -pv .cargo
   echo -e "[source.crates-io]\nreplace-with = \"vendored-sources\"\n[source.vendored-sources]\ndirectory = \"../vendor\"" > .cargo/config.toml

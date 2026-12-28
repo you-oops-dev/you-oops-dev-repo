@@ -24,6 +24,7 @@ pkgver() {
 
 build() {
 	cd "${srcdir}/${_pkgname}"
+	export RUSTC_WRAPPER=sccache
 	cargo build --release
 	upx -q --best --lzma "${srcdir}/${_pkgname}/target/release/awg-toggle" 2>/dev/null
 }

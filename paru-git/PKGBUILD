@@ -24,6 +24,7 @@ prepare() {
 
 build () {
   cd "$srcdir/$_pkgname"
+  export RUSTC_WRAPPER=sccache
 
   if pacman -T pacman-git > /dev/null; then
     _features+="git,"

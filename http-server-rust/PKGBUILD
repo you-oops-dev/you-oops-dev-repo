@@ -19,6 +19,7 @@ sha384sums=('f6e54ab9a8aa276277c53b7623a964da81c7526cd14922cec8058cc3af79e774398
 
 build() {
     cd "$pkgname-$pkgver" || return 1
+    export RUSTC_WRAPPER=sccache
     mkdir -pv .cargo
     echo -e "[source.crates-io]\nreplace-with = \"vendored-sources\"\n[source.vendored-sources]\ndirectory = \"../vendor\"" > .cargo/config.toml
     cargo build --release --all-features --locked

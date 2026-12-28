@@ -24,6 +24,7 @@ build() {
 
   export RUSTUP_TOOLCHAIN=stable
   export CARGO_TARGET_DIR=target
+  export RUSTC_WRAPPER=sccache
   #mkdir -pv .cargo
   #echo -e "[source.crates-io]\nreplace-with = \"vendored-sources\"\n[source.vendored-sources]\ndirectory = \"../vendor\"" > .cargo/config.toml
   # OpenSSL 4.x is supported starting from openssl 0.10.78 / openssl-sys 0.9.114

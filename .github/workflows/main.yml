@@ -22,6 +22,10 @@ jobs:
     needs: [prepare]
     runs-on: ubuntu-latest
 
+    env:
+      SCCACHE_GHA_ENABLED: "true"
+      RUSTC_WRAPPER: "sccache"
+
     container:
       image: archlinux
       options: --privileged
@@ -55,6 +59,9 @@ jobs:
         with:
           create-symlink: true
 
+      - name: Sccache
+        uses: mozilla-actions/sccache-action@v0.0.11
+
       - name: Settings ccache
         run: |
           sudo rm -rf /root/.ccache/ /home/build_pkg_container/.ccache/
@@ -62,6 +69,12 @@ jobs:
           sudo ln -sv /__w/you-oops-dev-repo/you-oops-dev-repo/.ccache /root/.ccache
           sudo chown -R build_pkg_container:users /__w/you-oops-dev-repo/you-oops-dev-repo/.ccache/ && sudo ls -la /home/build_pkg_container/.ccache/
           sudo ccache --set-config=max_size=2100M
+
+      - name: Settings sccache
+        run: |
+          sudo install -m0755 "${SCCACHE_PATH}" /usr/bin/sccache
+          # sccache env must survive `sudo -u build_pkg_container`
+          echo 'Defaults env_keep += "RUSTC_WRAPPER SCCACHE_GHA_ENABLED SCCACHE_PATH ACTIONS_RESULTS_URL ACTIONS_RUNTIME_TOKEN ACTIONS_CACHE_SERVICE_V2"' | sudo tee -ia /etc/sudoers
 
       - name: Show statistic ccache 1
         run: |
